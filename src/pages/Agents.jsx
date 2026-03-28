@@ -60,7 +60,7 @@ export default function Agents() {
       name: "Aisha Khan",
       role: "Luxury Waterfront Expert",
       location: "Los Angeles, CA",
-      img: "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=600",
+      img: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600",
       specialties: ["Luxury", "Waterfront", "Estates"],
       phone: "(310) 555-2211",
       email: "aisha.khan@atlasnode.com",

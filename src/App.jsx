@@ -1,4 +1,6 @@
 import { Routes, Route } from "react-router-dom";
+import ScrollToTop from "./components/ScrollToTop"; // ✅ added
+
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -17,137 +19,29 @@ import Contact from "./pages/Contact";
 
 export default function App() {
   return (
-    <Routes>
-      {/* Home */}
-      <Route
-        path="/"
-        element={
-          <Layout>
-            <Home />
-          </Layout>
-        }
-      />
+    <>
+      {/* ✅ Handles scroll reset on every route change */}
+      <ScrollToTop />
 
-      {/* Buy */}
-      <Route
-        path="/buy"
-        element={
-          <Layout>
-            <Buy />
-          </Layout>
-        }
-      />
+      <Routes>
+        <Route path="/" element={<Layout><Home /></Layout>} />
+        <Route path="/buy" element={<Layout><Buy /></Layout>} />
+        <Route path="/sell" element={<Layout><Sell /></Layout>} />
+        <Route path="/agents" element={<Layout><Agents /></Layout>} />
+        <Route path="/listings" element={<Layout><FeaturedListings /></Layout>} />
+        <Route path="/listings/:id" element={<Layout><ListingDetails /></Layout>} />
+        <Route path="/about" element={<Layout><About /></Layout>} />
+        <Route path="/account" element={<Layout><Account /></Layout>} />
+        <Route path="/mortgage" element={<Layout><Mortgage /></Layout>} />
+        <Route path="/preapproved" element={<Layout><PreApproved /></Layout>} />
+        <Route path="/login" element={<Layout><Login /></Layout>} />
+        <Route path="/schedule-tour" element={<Layout><ScheduleTour /></Layout>} />
+        <Route path="/agent/:id" element={<Layout><AgentProfile /></Layout>} />
+        <Route path="/contact" element={<Layout><Contact /></Layout>} />
 
-      {/* Sell */}
-      <Route
-        path="/sell"
-        element={
-          <Layout>
-            <Sell />
-          </Layout>
-        }
-      />
-
-      {/* Find Agents */}
-      <Route
-        path="/agents"
-        element={
-          <Layout>
-            <Agents />
-          </Layout>
-        }
-      />
-
-      {/* Listings */}
-      <Route
-        path="/listings"
-        element={
-          <Layout>
-            <FeaturedListings />
-          </Layout>
-        }
-      />
-
-      {/* Listing Details */}
-      <Route
-        path="/listings/:id"
-        element={
-          <Layout>
-            <ListingDetails />
-          </Layout>
-        }
-      />
-
-      {/* About */}
-      <Route
-        path="/about"
-        element={
-          <Layout>
-            <About />
-          </Layout>
-        }
-      />
-
-      {/* Account (user profile, login, etc.) */}
-      <Route
-        path="/account"
-        element={
-          <Layout>
-            <Account />
-          </Layout>
-        }
-      />
-
-      {/* Mortgage Calculator / Tools */}
-      <Route
-        path="/mortgage"
-        element={
-          <Layout>
-            <Mortgage />
-          </Layout>
-        }
-      />
-
-      <Route
-        path="/preapproved"
-        element={
-          <Layout>
-            <PreApproved />
-          </Layout>
-        }
-      />
-
-      <Route
-        path="/login"
-        element={
-          <Layout>
-            <Login />
-          </Layout>
-        }
-      />
-
-      <Route path="/schedule-tour" element={<Layout><ScheduleTour /></Layout>} /> 
-
-      <Route
-  path="/agent/:id"
-  element={
-    <Layout>
-      <AgentProfile />
-    </Layout>
-  }
-/>
-
-    <Route
-  path="/contact"
-  element={
-    <Layout>
-      <Contact />
-    </Layout>
-  }
-/>
-
-      {/* Optional: 404 fallback (add later if needed) */}
-      {/* <Route path="*" element={<NotFound />} /> */}
-    </Routes>
+        {/* Optional 404 page */}
+        {/* <Route path="*" element={<NotFound />} /> */}
+      </Routes>
+    </>
   );
 }

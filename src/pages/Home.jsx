@@ -92,17 +92,15 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl font-bold mb-6">
-                A Smarter Way to Buy & Sell
+                A Smarter Way To Buy And  Sell
               </h2>
 
               <p className="text-gray-400 mb-6 leading-relaxed">
-                Our platform combines advanced search technology with real human expertise.
-                Whether you're purchasing your first home or investing in premium real estate,
-                we provide a seamless, transparent, and powerful experience.
+                Our platform seamlessly blends advanced search technology with genuine human expertise to deliver a smarter way to navigate real estate. From intuitive property discovery tools to personalized guidance from experienced professionals, every step is designed with clarity and efficiency in mind. Whether you're purchasing your first home or expanding your portfolio with premium investments, we ensure a transparent, streamlined, and powerful experience tailored to your goals.
               </p>
 
               <p className="text-gray-400">
-                From curated listings to expert negotiation — we handle every detail so you can focus on what matters most.
+                From curated listings to expert negotiation, we handle every detail so you can focus on what matters most.
               </p>
             </motion.div>
 
@@ -157,7 +155,7 @@ export default function Home() {
           </h2>
 
           <p className="text-gray-400 mb-10 max-w-2xl mx-auto">
-            Whether you're buying, selling, or investing — AtlasNode gives you the tools, insights, and support to succeed.
+            Whether you're buying, selling, or investing, AtlasNode gives you the tools, insights, and support to succeed.
           </p>
 
           <Link

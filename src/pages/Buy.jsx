@@ -87,13 +87,13 @@ export default function Buy() {
             number="4"
             title="Make an Offer Online"
             description="Submit offers digitally, review disclosures, and sign documents securely from your device."
-            img="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"
+            img="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?w=800"
           />
           <StepCard
             number="5"
             title="Close Remotely"
             description="Complete inspections, appraisals, and closing electronically — fast, safe, and paperless."
-            img="https://images.unsplash.com/photo-1613977257363-707ba934822f?w=800"
+            img="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800"
           />
           <StepCard
             number="6"
@@ -113,19 +113,19 @@ export default function Buy() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
             <BenefitCard
-              title="Convenience"
-              description="Tour homes anytime, anywhere — no scheduling conflicts or travel required."
-              img="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600"
-            />
+             title="Convenience"
+             description="Tour homes anytime, anywhere — no scheduling conflicts or travel required."
+             img="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+             />
             <BenefitCard
               title="Safety"
               description="Minimize in-person visits, especially important during health concerns or busy schedules."
-              img="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
+              img="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=600"
             />
             <BenefitCard
               title="Better Decisions"
               description="High-quality visuals and details help you evaluate properties more thoroughly before committing."
-              img="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600"
+              img="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600"
             />
           </div>
 
