@@ -49,7 +49,7 @@ export default function Buy() {
         Start Your Search Today
       </Link>
       <Link
-        to="/get-valuation"
+        to="/Valuation"
         className="border-2 border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-black px-8 py-4 sm:px-12 sm:py-5 rounded-full font-bold text-lg sm:text-xl transition-all hover:scale-105"
       >
         Get a Free Valuation

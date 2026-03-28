@@ -26,7 +26,7 @@ export default function Sell() {
           </p>
 
           <Link
-            to="/get-valuation"
+            to="/Valuation"
             className="bg-white text-black px-10 py-4 rounded-full font-semibold hover:bg-gray-200 transition"
           >
             Get a Free Valuation

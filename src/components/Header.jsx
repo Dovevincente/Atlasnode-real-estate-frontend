@@ -1,6 +1,6 @@
 // src/components/Header.jsx
 import { useState, useEffect } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -45,7 +45,7 @@ export default function Header() {
             Atlas<span className="text-amber-400">Node</span>
           </h1>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Nav + CTA */}
           <div className="hidden md:flex items-center gap-10">
             <nav className="flex items-center gap-8">
               {navLinks.map((item) => (
@@ -66,6 +66,14 @@ export default function Header() {
                 </NavLink>
               ))}
             </nav>
+
+            {/* Get Valuation Button - Now Linked */}
+            <Link
+              to="/valuation"
+              className="bg-amber-400 hover:bg-amber-300 text-black px-6 py-2.5 rounded-full font-bold transition shadow-md hover:shadow-lg"
+            >
+              Get Valuation
+            </Link>
           </div>
 
           {/* Mobile Hamburger */}
@@ -90,7 +98,7 @@ export default function Header() {
 
         {/* Mobile Menu */}
         <div
-          className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${
+          className={`md:hidden overflow-hidden transition-all duration-300 ${
             isMenuOpen ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"
           }`}
         >
@@ -101,7 +109,7 @@ export default function Header() {
                 to={item.path}
                 onClick={closeMenu}
                 className={({ isActive }) =>
-                  `text-xl font-medium transition-colors ${
+                  `text-xl font-medium ${
                     isActive
                       ? "text-amber-400"
                       : "text-gray-200 hover:text-amber-300"
@@ -111,6 +119,15 @@ export default function Header() {
                 {item.label}
               </NavLink>
             ))}
+
+            {/* Get Valuation Button in Mobile Menu */}
+            <Link
+              to="/valuation"
+              onClick={closeMenu}
+              className="mt-4 bg-amber-400 hover:bg-amber-300 text-black px-8 py-3 rounded-full font-bold transition shadow-md hover:shadow-lg w-3/4 max-w-xs text-center"
+            >
+              Get Valuation
+            </Link>
           </nav>
         </div>
       </div>

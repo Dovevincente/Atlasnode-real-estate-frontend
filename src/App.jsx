@@ -16,7 +16,7 @@ import Login from "./pages/Login";
 import ScheduleTour from "./pages/ScheduleTour";
 import AgentProfile from "./pages/AgentProfile";
 import Contact from "./pages/Contact";
-
+import Valuation from "./pages/Valuation";
 export default function App() {
   return (
     <>
@@ -38,7 +38,7 @@ export default function App() {
         <Route path="/schedule-tour" element={<Layout><ScheduleTour /></Layout>} />
         <Route path="/agent/:id" element={<Layout><AgentProfile /></Layout>} />
         <Route path="/contact" element={<Layout><Contact /></Layout>} />
-
+        <Route path="/valuation" element={<Layout><Valuation /></Layout>}/>
         {/* Optional 404 page */}
         {/* <Route path="*" element={<NotFound />} /> */}
       </Routes>
